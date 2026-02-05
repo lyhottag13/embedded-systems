@@ -1,0 +1,14 @@
+<body>
+    <h3>The light is <span id="light-text">
+            <%= light || "UNKNOWN" %>
+        </span></h3>
+    <br>
+    <button id="toggle">Toggle!</button>
+    <input id="input" maxlength="15">
+    <button id="morse-submit"></button>
+    <script>
+        const ip = "http://<%= ip || 'localhost'%>:3000";
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js"></script>
+    <script src="index.js" type="module"></script>
+</body>
